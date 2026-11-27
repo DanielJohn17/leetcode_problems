@@ -1,5 +1,3 @@
-import "fmt"
-
 func findMaxAverage(nums []int, k int) float64 {
     curSum, bestSum := func () (int, int) {
         total := 0
@@ -8,8 +6,6 @@ func findMaxAverage(nums []int, k int) float64 {
         }
         return total, total
     }()
-
-    fmt.Println(curSum, bestSum)
 
     for i := k; i < len(nums); i++ {
         curSum += nums[i] - nums[i - k]
